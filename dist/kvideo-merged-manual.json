@@ -610,9 +610,9 @@
     "priority": 61
   },
   {
-    "id": "apidanaizi-com",
-    "name": "18dnz",
-    "baseUrl": "https://apidanaizi.com/api.php",
+    "id": "hsckzy-xyz",
+    "name": "18hsck",
+    "baseUrl": "https://hsckzy.xyz/api.php",
     "searchPath": "/provide/vod",
     "detailPath": "/provide/vod",
     "group": "premium",
@@ -620,9 +620,9 @@
     "priority": 62
   },
   {
-    "id": "jkunzyapi-com",
-    "name": "18jkun",
-    "baseUrl": "https://jkunzyapi.com/api.php",
+    "id": "apidanaizi-com",
+    "name": "18dnz",
+    "baseUrl": "https://apidanaizi.com/api.php",
     "searchPath": "/provide/vod",
     "detailPath": "/provide/vod",
     "group": "premium",
@@ -630,9 +630,9 @@
     "priority": 63
   },
   {
-    "id": "lbapi9-com",
-    "name": "18lb",
-    "baseUrl": "https://lbapi9.com/api.php",
+    "id": "jkunzyapi-com",
+    "name": "18jkun",
+    "baseUrl": "https://jkunzyapi.com/api.php",
     "searchPath": "/provide/vod",
     "detailPath": "/provide/vod",
     "group": "premium",
@@ -740,16 +740,6 @@
     "priority": 74
   },
   {
-    "id": "xingba111-com",
-    "name": "18xb2",
-    "baseUrl": "https://xingba222.com/api.php",
-    "searchPath": "/provide/vod",
-    "detailPath": "/provide/vod",
-    "group": "premium",
-    "enabled": true,
-    "priority": 75
-  },
-  {
     "id": "aosikazy-com",
     "name": "18ask",
     "baseUrl": "https://aosikazy.com/api.php",
@@ -757,7 +747,7 @@
     "detailPath": "/provide/vod",
     "group": "premium",
     "enabled": true,
-    "priority": 76
+    "priority": 75
   },
   {
     "id": "siwazyw-tv",
@@ -767,7 +757,7 @@
     "detailPath": "/provide/vod",
     "group": "premium",
     "enabled": true,
-    "priority": 77
+    "priority": 76
   },
   {
     "id": "91jp",
@@ -777,7 +767,7 @@
     "detailPath": "/provide/vod",
     "group": "premium",
     "enabled": true,
-    "priority": 78
+    "priority": 77
   },
   {
     "id": "lajiao",
@@ -787,7 +777,7 @@
     "detailPath": "/provide/vod",
     "group": "premium",
     "enabled": true,
-    "priority": 79
+    "priority": 78
   },
   {
     "id": "xing",
@@ -797,7 +787,7 @@
     "detailPath": "/provide/vod",
     "group": "premium",
     "enabled": true,
-    "priority": 80
+    "priority": 79
   },
   {
     "id": "ck",
@@ -807,7 +797,7 @@
     "detailPath": "/provide/vod",
     "group": "premium",
     "enabled": true,
-    "priority": 81
+    "priority": 80
   },
   {
     "id": "senlin",
@@ -817,7 +807,7 @@
     "detailPath": "/provide/vod",
     "group": "premium",
     "enabled": true,
-    "priority": 82
+    "priority": 81
   },
   {
     "id": "yutu",
@@ -827,17 +817,17 @@
     "detailPath": "/provide/vod",
     "group": "premium",
     "enabled": true,
-    "priority": 83
+    "priority": 82
   },
   {
     "id": "hsck",
-    "name": "18hsck",
+    "name": "18hsck2",
     "baseUrl": "https://hsckzy.vip/api.php",
     "searchPath": "/provide/vod",
     "detailPath": "/provide/vod",
     "group": "premium",
     "enabled": true,
-    "priority": 84
+    "priority": 83
   },
   {
     "id": "yutuzy3-com",
@@ -847,7 +837,7 @@
     "detailPath": "/provide/vod",
     "group": "premium",
     "enabled": true,
-    "priority": 85
+    "priority": 84
   },
   {
     "id": "api-11bat-com",
@@ -857,7 +847,7 @@
     "detailPath": "/provide/vod",
     "group": "premium",
     "enabled": true,
-    "priority": 86
+    "priority": 85
   },
   {
     "id": "vnzyz-com",
@@ -867,6 +857,6 @@
     "detailPath": "/provide/vod",
     "group": "premium",
     "enabled": true,
-    "priority": 87
+    "priority": 86
   }
 ]
