@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04 04:31 +08:00",
+  "generated_at": "2026-12-05 10:24 +08:00",
   "upstream": "本仓库 + puppet680/KVideo-config + 335459215/kvideo-sources",
   "inputs": {
     "本仓库": {
@@ -16,13 +16,13 @@
     }
   },
   "collected": 308,
-  "dropped_invalid": 107,
+  "dropped_invalid": 110,
   "merged_duplicates": 102,
   "dropped_xml": 6,
-  "output": 99,
-  "normal": 60,
-  "premium": 39,
-  "manual_exportable": 88,
+  "output": 96,
+  "normal": 58,
+  "premium": 38,
+  "manual_exportable": 85,
   "invalid_samples": [
     {
       "host": "caiji.dbzy5.com",
@@ -140,6 +140,11 @@
       "from": "k335"
     },
     {
+      "host": "ffzy1.tv",
+      "reason": "HTTP 非200/宕机",
+      "from": "k335"
+    },
+    {
       "host": "api.dmku.com",
       "reason": "超时/宕机",
       "from": "k335"
@@ -217,11 +222,6 @@
     {
       "host": "www.ggmmzy.com:9999",
       "reason": "超时/宕机",
-      "from": "k335"
-    },
-    {
-      "host": "dadiapi.com",
-      "reason": "接口解析错误/非JSON",
       "from": "k335"
     }
   ],

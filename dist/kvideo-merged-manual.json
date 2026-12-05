@@ -470,16 +470,6 @@
     "priority": 47
   },
   {
-    "id": "feifan1",
-    "name": "非凡线路1",
-    "baseUrl": "http://ffzy1.tv/api.php",
-    "searchPath": "/provide/vod",
-    "detailPath": "/provide/vod",
-    "group": "normal",
-    "enabled": true,
-    "priority": 48
-  },
-  {
     "id": "feifan",
     "name": "非凡资源2",
     "baseUrl": "http://ffzy5.tv/api.php",
@@ -487,7 +477,7 @@
     "detailPath": "/provide/vod",
     "group": "normal",
     "enabled": true,
-    "priority": 49
+    "priority": 48
   },
   {
     "id": "feifancj2",
@@ -497,7 +487,7 @@
     "detailPath": "/provide/vod",
     "group": "normal",
     "enabled": true,
-    "priority": 50
+    "priority": 49
   },
   {
     "id": "moduzy",
@@ -507,7 +497,7 @@
     "detailPath": "/provide/vod",
     "group": "normal",
     "enabled": true,
-    "priority": 51
+    "priority": 50
   },
   {
     "id": "jiangyu",
@@ -517,7 +507,7 @@
     "detailPath": "/provide/vod",
     "group": "normal",
     "enabled": true,
-    "priority": 52
+    "priority": 51
   },
   {
     "id": "baofeng2",
@@ -527,17 +517,7 @@
     "detailPath": "/provide/vod",
     "group": "normal",
     "enabled": true,
-    "priority": 53
-  },
-  {
-    "id": "ffzy-tv",
-    "name": "非凡影视直连",
-    "baseUrl": "http://ffzy.tv/api.php",
-    "searchPath": "/provide/vod",
-    "detailPath": "/provide/vod",
-    "group": "normal",
-    "enabled": true,
-    "priority": 54
+    "priority": 52
   },
   {
     "id": "117-232",
@@ -547,7 +527,7 @@
     "detailPath": "/provide/vod",
     "group": "normal",
     "enabled": true,
-    "priority": 55
+    "priority": 53
   },
   {
     "id": "91md-me",
@@ -557,7 +537,7 @@
     "detailPath": "/provide/vod",
     "group": "premium",
     "enabled": true,
-    "priority": 56
+    "priority": 54
   },
   {
     "id": "155zy2-com",
@@ -567,7 +547,7 @@
     "detailPath": "/provide/vod",
     "group": "premium",
     "enabled": true,
-    "priority": 57
+    "priority": 55
   },
   {
     "id": "apiyutu-com",
@@ -577,7 +557,7 @@
     "detailPath": "/provide/vod",
     "group": "premium",
     "enabled": true,
-    "priority": 58
+    "priority": 56
   },
   {
     "id": "fhapi9-com",
@@ -587,7 +567,7 @@
     "detailPath": "/provide/vod",
     "group": "premium",
     "enabled": true,
-    "priority": 59
+    "priority": 57
   },
   {
     "id": "apilsbzy1-com",
@@ -597,7 +577,7 @@
     "detailPath": "/provide/vod",
     "group": "premium",
     "enabled": true,
-    "priority": 60
+    "priority": 58
   },
   {
     "id": "xiaojizy-live",
@@ -607,7 +587,7 @@
     "detailPath": "/provide/vod",
     "group": "premium",
     "enabled": true,
-    "priority": 61
+    "priority": 59
   },
   {
     "id": "hsckzy-xyz",
@@ -617,7 +597,7 @@
     "detailPath": "/provide/vod",
     "group": "premium",
     "enabled": true,
-    "priority": 62
+    "priority": 60
   },
   {
     "id": "apidanaizi-com",
@@ -627,7 +607,7 @@
     "detailPath": "/provide/vod",
     "group": "premium",
     "enabled": true,
-    "priority": 63
+    "priority": 61
   },
   {
     "id": "jkunzyapi-com",
@@ -637,7 +617,7 @@
     "detailPath": "/provide/vod",
     "group": "premium",
     "enabled": true,
-    "priority": 64
+    "priority": 62
   },
   {
     "id": "lbapi9-com",
@@ -647,7 +627,7 @@
     "detailPath": "/provide/vod",
     "group": "premium",
     "enabled": true,
-    "priority": 65
+    "priority": 63
   },
   {
     "id": "naixxzy-com",
@@ -657,7 +637,7 @@
     "detailPath": "/provide/vod",
     "group": "premium",
     "enabled": true,
-    "priority": 66
+    "priority": 64
   },
   {
     "id": "slapibf-com",
@@ -667,7 +647,7 @@
     "detailPath": "/provide/vod",
     "group": "premium",
     "enabled": true,
-    "priority": 67
+    "priority": 65
   },
   {
     "id": "apilj-com",
@@ -677,7 +657,7 @@
     "detailPath": "/provide/vod",
     "group": "premium",
     "enabled": true,
-    "priority": 68
+    "priority": 66
   },
   {
     "id": "shayuapi-com",
@@ -687,7 +667,7 @@
     "detailPath": "/provide/vod",
     "group": "premium",
     "enabled": true,
-    "priority": 69
+    "priority": 67
   },
   {
     "id": "doudouzy-com",
@@ -697,7 +677,7 @@
     "detailPath": "/provide/vod",
     "group": "premium",
     "enabled": true,
-    "priority": 70
+    "priority": 68
   },
   {
     "id": "didizy-com",
@@ -707,7 +687,7 @@
     "detailPath": "/provide/vod",
     "group": "premium",
     "enabled": true,
-    "priority": 71
+    "priority": 69
   },
   {
     "id": "heiliaozy-cc",
@@ -717,7 +697,7 @@
     "detailPath": "/provide/vod",
     "group": "premium",
     "enabled": true,
-    "priority": 72
+    "priority": 70
   },
   {
     "id": "thzy8-me",
@@ -727,7 +707,7 @@
     "detailPath": "/provide/vod",
     "group": "premium",
     "enabled": true,
-    "priority": 73
+    "priority": 71
   },
   {
     "id": "www-jingpinx-com",
@@ -737,7 +717,7 @@
     "detailPath": "/provide/vod",
     "group": "premium",
     "enabled": true,
-    "priority": 74
+    "priority": 72
   },
   {
     "id": "ckzy-me",
@@ -747,7 +727,7 @@
     "detailPath": "/provide/vod",
     "group": "premium",
     "enabled": true,
-    "priority": 75
+    "priority": 73
   },
   {
     "id": "xingba111-com",
@@ -757,7 +737,7 @@
     "detailPath": "/provide/vod",
     "group": "premium",
     "enabled": true,
-    "priority": 76
+    "priority": 74
   },
   {
     "id": "aosikazy-com",
@@ -767,7 +747,7 @@
     "detailPath": "/provide/vod",
     "group": "premium",
     "enabled": true,
-    "priority": 77
+    "priority": 75
   },
   {
     "id": "siwazyw-tv",
@@ -777,7 +757,7 @@
     "detailPath": "/provide/vod",
     "group": "premium",
     "enabled": true,
-    "priority": 78
+    "priority": 76
   },
   {
     "id": "91jp",
@@ -787,7 +767,7 @@
     "detailPath": "/provide/vod",
     "group": "premium",
     "enabled": true,
-    "priority": 79
+    "priority": 77
   },
   {
     "id": "lajiao",
@@ -797,7 +777,7 @@
     "detailPath": "/provide/vod",
     "group": "premium",
     "enabled": true,
-    "priority": 80
+    "priority": 78
   },
   {
     "id": "xing",
@@ -807,7 +787,7 @@
     "detailPath": "/provide/vod",
     "group": "premium",
     "enabled": true,
-    "priority": 81
+    "priority": 79
   },
   {
     "id": "ck",
@@ -817,7 +797,7 @@
     "detailPath": "/provide/vod",
     "group": "premium",
     "enabled": true,
-    "priority": 82
+    "priority": 80
   },
   {
     "id": "senlin",
@@ -827,7 +807,7 @@
     "detailPath": "/provide/vod",
     "group": "premium",
     "enabled": true,
-    "priority": 83
+    "priority": 81
   },
   {
     "id": "yutu",
@@ -837,17 +817,7 @@
     "detailPath": "/provide/vod",
     "group": "premium",
     "enabled": true,
-    "priority": 84
-  },
-  {
-    "id": "hsck",
-    "name": "18hsck2",
-    "baseUrl": "https://hsckzy.vip/api.php",
-    "searchPath": "/provide/vod",
-    "detailPath": "/provide/vod",
-    "group": "premium",
-    "enabled": true,
-    "priority": 85
+    "priority": 82
   },
   {
     "id": "yutuzy3-com",
@@ -857,7 +827,7 @@
     "detailPath": "/provide/vod",
     "group": "premium",
     "enabled": true,
-    "priority": 86
+    "priority": 83
   },
   {
     "id": "api-11bat-com",
@@ -867,7 +837,7 @@
     "detailPath": "/provide/vod",
     "group": "premium",
     "enabled": true,
-    "priority": 87
+    "priority": 84
   },
   {
     "id": "vnzyz-com",
@@ -877,6 +847,6 @@
     "detailPath": "/provide/vod",
     "group": "premium",
     "enabled": true,
-    "priority": 88
+    "priority": 85
   }
 ]
