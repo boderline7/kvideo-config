@@ -1,8 +1,8 @@
 {
   "name": "KVideo 中文源 · 常规（汇总）",
-  "updated_at": "2026-12-05 10:24 +08:00",
+  "updated_at": "2026-12-06 09:39 +08:00",
   "upstream": "本仓库 + puppet680/KVideo-config + 335459215/kvideo-sources",
-  "count": 58,
+  "count": 60,
   "mode": "merge-normal",
   "sources": [
     {
@@ -516,6 +516,16 @@
       "priority": 51
     },
     {
+      "id": "feifan1",
+      "name": "非凡线路1",
+      "baseUrl": "http://ffzy1.tv/api.php/provide/vod",
+      "searchPath": "",
+      "detailPath": "",
+      "group": "normal",
+      "enabled": true,
+      "priority": 52
+    },
+    {
       "id": "feifan",
       "name": "非凡资源2",
       "baseUrl": "http://ffzy5.tv/api.php/provide/vod",
@@ -523,7 +533,7 @@
       "detailPath": "",
       "group": "normal",
       "enabled": true,
-      "priority": 52
+      "priority": 53
     },
     {
       "id": "feifancj2",
@@ -533,7 +543,7 @@
       "detailPath": "",
       "group": "normal",
       "enabled": true,
-      "priority": 53
+      "priority": 54
     },
     {
       "id": "moduzy",
@@ -543,7 +553,7 @@
       "detailPath": "",
       "group": "normal",
       "enabled": true,
-      "priority": 54
+      "priority": 55
     },
     {
       "id": "jiangyu",
@@ -553,7 +563,7 @@
       "detailPath": "",
       "group": "normal",
       "enabled": true,
-      "priority": 55
+      "priority": 56
     },
     {
       "id": "baofeng2",
@@ -563,7 +573,7 @@
       "detailPath": "",
       "group": "normal",
       "enabled": true,
-      "priority": 56
+      "priority": 57
     },
     {
       "id": "mahua-1080zyku",
@@ -573,7 +583,17 @@
       "detailPath": "",
       "group": "normal",
       "enabled": true,
-      "priority": 57
+      "priority": 58
+    },
+    {
+      "id": "ffzy-tv",
+      "name": "非凡影视直连",
+      "baseUrl": "http://ffzy.tv/api.php/provide/vod",
+      "searchPath": "",
+      "detailPath": "",
+      "group": "normal",
+      "enabled": true,
+      "priority": 59
     },
     {
       "id": "117-232",
@@ -583,7 +603,7 @@
       "detailPath": "",
       "group": "normal",
       "enabled": true,
-      "priority": 58
+      "priority": 60
     }
   ]
 }
