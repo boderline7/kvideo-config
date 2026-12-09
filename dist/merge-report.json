@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08 14:43 +08:00",
+  "generated_at": "2026-12-09 12:44 +08:00",
   "upstream": "本仓库 + puppet680/KVideo-config + 335459215/kvideo-sources",
   "inputs": {
     "本仓库": {
@@ -16,13 +16,13 @@
     }
   },
   "collected": 308,
-  "dropped_invalid": 122,
-  "merged_duplicates": 94,
+  "dropped_invalid": 107,
+  "merged_duplicates": 102,
   "dropped_xml": 6,
-  "output": 92,
-  "normal": 57,
-  "premium": 35,
-  "manual_exportable": 81,
+  "output": 99,
+  "normal": 60,
+  "premium": 39,
+  "manual_exportable": 88,
   "invalid_samples": [
     {
       "host": "caiji.dbzy5.com",
@@ -32,11 +32,6 @@
     {
       "host": "wolongzyw.com",
       "reason": "接口解析错误/非JSON",
-      "from": "own"
-    },
-    {
-      "host": "api.zuidapi.com",
-      "reason": "超时/宕机",
       "from": "own"
     },
     {
@@ -50,32 +45,12 @@
       "from": "own"
     },
     {
-      "host": "zuidazy.me",
-      "reason": "HTTP 非200/宕机",
-      "from": "own"
-    },
-    {
       "host": "wwzy.tv",
       "reason": "接口解析错误/非JSON",
       "from": "own"
     },
     {
-      "host": "caiji.kuaichezy.org",
-      "reason": "超时/宕机",
-      "from": "own"
-    },
-    {
       "host": "lbapiby.com",
-      "reason": "HTTP 非200/宕机",
-      "from": "own"
-    },
-    {
-      "host": "apiyutu.com",
-      "reason": "HTTP 非200/宕机",
-      "from": "own"
-    },
-    {
-      "host": "apilsbzy1.com",
       "reason": "HTTP 非200/宕机",
       "from": "own"
     },
@@ -120,11 +95,6 @@
       "from": "p680"
     },
     {
-      "host": "api.zuidapi.com",
-      "reason": "超时/宕机",
-      "from": "p680"
-    },
-    {
       "host": "api.wwzy.tv",
       "reason": "接口解析错误/非JSON",
       "from": "p680"
@@ -136,16 +106,6 @@
     },
     {
       "host": "lbapiby.com",
-      "reason": "HTTP 非200/宕机",
-      "from": "p680"
-    },
-    {
-      "host": "apiyutu.com",
-      "reason": "HTTP 非200/宕机",
-      "from": "p680"
-    },
-    {
-      "host": "apilsbzy1.com",
       "reason": "HTTP 非200/宕机",
       "from": "p680"
     },
@@ -168,16 +128,6 @@
       "host": "caiji.semaozy.net",
       "reason": "列表为空",
       "from": "p680"
-    },
-    {
-      "host": "zuidazy.me",
-      "reason": "HTTP 非200/宕机",
-      "from": "k335"
-    },
-    {
-      "host": "api.zuidapi.com",
-      "reason": "超时/宕机",
-      "from": "k335"
     },
     {
       "host": "dbzy.tv",
@@ -221,6 +171,56 @@
     },
     {
       "host": "api.wwzy.tv",
+      "reason": "接口解析错误/非JSON",
+      "from": "k335"
+    },
+    {
+      "host": "collect.wolongzyw.com",
+      "reason": "接口解析错误/非JSON",
+      "from": "k335"
+    },
+    {
+      "host": "collect.wolongzy.cc",
+      "reason": "超时/宕机",
+      "from": "k335"
+    },
+    {
+      "host": "p2100.net",
+      "reason": "HTTP 非200/宕机",
+      "from": "k335"
+    },
+    {
+      "host": "caiji.putaozy.net",
+      "reason": "超时/宕机",
+      "from": "k335"
+    },
+    {
+      "host": "www.yyzywcj.com",
+      "reason": "超时/宕机",
+      "from": "k335"
+    },
+    {
+      "host": "pz.v88.qzz.io",
+      "reason": "HTTP 非200/宕机",
+      "from": "k335"
+    },
+    {
+      "host": "kkzy.me",
+      "reason": "超时/宕机",
+      "from": "k335"
+    },
+    {
+      "host": "pz.v88.qzz.io",
+      "reason": "HTTP 非200/宕机",
+      "from": "k335"
+    },
+    {
+      "host": "www.ggmmzy.com:9999",
+      "reason": "超时/宕机",
+      "from": "k335"
+    },
+    {
+      "host": "dadiapi.com",
       "reason": "接口解析错误/非JSON",
       "from": "k335"
     }
