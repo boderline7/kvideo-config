@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12 18:30 +08:00",
+  "generated_at": "2026-12-13 16:31 +08:00",
   "upstream": "本仓库 + puppet680/KVideo-config + 335459215/kvideo-sources",
   "inputs": {
     "本仓库": {
@@ -16,13 +16,13 @@
     }
   },
   "collected": 308,
-  "dropped_invalid": 108,
+  "dropped_invalid": 107,
   "merged_duplicates": 102,
   "dropped_xml": 6,
-  "output": 98,
+  "output": 99,
   "normal": 60,
-  "premium": 38,
-  "manual_exportable": 87,
+  "premium": 39,
+  "manual_exportable": 88,
   "invalid_samples": [
     {
       "host": "caiji.dbzy5.com",

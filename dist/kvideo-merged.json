@@ -1,8 +1,8 @@
 {
   "name": "KVideo 中文源 · 三方汇总",
-  "updated_at": "2026-12-12 18:30 +08:00",
+  "updated_at": "2026-12-13 16:31 +08:00",
   "upstream": "本仓库 + puppet680/KVideo-config + 335459215/kvideo-sources",
-  "count": 98,
+  "count": 99,
   "mode": "merge",
   "sources": [
     {
@@ -956,6 +956,16 @@
       "priority": 95
     },
     {
+      "id": "hsck",
+      "name": "18hsck2",
+      "baseUrl": "https://hsckzy.vip/api.php/provide/vod",
+      "searchPath": "",
+      "detailPath": "",
+      "group": "premium",
+      "enabled": true,
+      "priority": 96
+    },
+    {
       "id": "yutuzy3-com",
       "name": "18yutu2",
       "baseUrl": "https://yutuzy3.com/api.php/provide/vod",
@@ -963,7 +973,7 @@
       "detailPath": "",
       "group": "premium",
       "enabled": true,
-      "priority": 96
+      "priority": 97
     },
     {
       "id": "api-11bat-com",
@@ -973,7 +983,7 @@
       "detailPath": "",
       "group": "premium",
       "enabled": true,
-      "priority": 97
+      "priority": 98
     },
     {
       "id": "vnzyz-com",
@@ -983,7 +993,7 @@
       "detailPath": "",
       "group": "premium",
       "enabled": true,
-      "priority": 98
+      "priority": 99
     }
   ]
 }
