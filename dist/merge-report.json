@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14 16:58 +08:00",
+  "generated_at": "2026-12-15 22:57 +08:00",
   "upstream": "本仓库 + puppet680/KVideo-config + 335459215/kvideo-sources",
   "inputs": {
     "本仓库": {
@@ -16,13 +16,13 @@
     }
   },
   "collected": 308,
-  "dropped_invalid": 112,
-  "merged_duplicates": 100,
+  "dropped_invalid": 107,
+  "merged_duplicates": 102,
   "dropped_xml": 6,
-  "output": 96,
-  "normal": 58,
-  "premium": 38,
-  "manual_exportable": 85,
+  "output": 99,
+  "normal": 60,
+  "premium": 39,
+  "manual_exportable": 88,
   "invalid_samples": [
     {
       "host": "caiji.dbzy5.com",
@@ -45,18 +45,8 @@
       "from": "own"
     },
     {
-      "host": "zuidazy.me",
-      "reason": "超时/宕机",
-      "from": "own"
-    },
-    {
       "host": "wwzy.tv",
       "reason": "接口解析错误/非JSON",
-      "from": "own"
-    },
-    {
-      "host": "caiji.kuaichezy.org",
-      "reason": "超时/宕机",
       "from": "own"
     },
     {
@@ -86,7 +76,7 @@
     },
     {
       "host": "www.xiangjiaozyw.com",
-      "reason": "超时/宕机",
+      "reason": "接口解析错误/非JSON",
       "from": "own"
     },
     {
@@ -138,11 +128,6 @@
       "host": "caiji.semaozy.net",
       "reason": "列表为空",
       "from": "p680"
-    },
-    {
-      "host": "zuidazy.me",
-      "reason": "超时/宕机",
-      "from": "k335"
     },
     {
       "host": "dbzy.tv",
@@ -222,6 +207,21 @@
     {
       "host": "kkzy.me",
       "reason": "超时/宕机",
+      "from": "k335"
+    },
+    {
+      "host": "pz.v88.qzz.io",
+      "reason": "HTTP 非200/宕机",
+      "from": "k335"
+    },
+    {
+      "host": "www.ggmmzy.com:9999",
+      "reason": "超时/宕机",
+      "from": "k335"
+    },
+    {
+      "host": "dadiapi.com",
+      "reason": "接口解析错误/非JSON",
       "from": "k335"
     }
   ],
