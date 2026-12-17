@@ -830,6 +830,16 @@
     "priority": 83
   },
   {
+    "id": "hsck",
+    "name": "18hsck2",
+    "baseUrl": "https://hsckzy.vip/api.php",
+    "searchPath": "/provide/vod",
+    "detailPath": "/provide/vod",
+    "group": "premium",
+    "enabled": true,
+    "priority": 84
+  },
+  {
     "id": "yutuzy3-com",
     "name": "18yutu2",
     "baseUrl": "https://yutuzy3.com/api.php",
@@ -837,7 +847,7 @@
     "detailPath": "/provide/vod",
     "group": "premium",
     "enabled": true,
-    "priority": 84
+    "priority": 85
   },
   {
     "id": "api-11bat-com",
@@ -847,7 +857,7 @@
     "detailPath": "/provide/vod",
     "group": "premium",
     "enabled": true,
-    "priority": 85
+    "priority": 86
   },
   {
     "id": "vnzyz-com",
@@ -857,6 +867,6 @@
     "detailPath": "/provide/vod",
     "group": "premium",
     "enabled": true,
-    "priority": 86
+    "priority": 87
   }
 ]
