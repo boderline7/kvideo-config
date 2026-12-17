@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16 17:11 +08:00",
+  "generated_at": "2026-12-17 09:24 +08:00",
   "upstream": "本仓库 + puppet680/KVideo-config + 335459215/kvideo-sources",
   "inputs": {
     "本仓库": {
@@ -16,13 +16,13 @@
     }
   },
   "collected": 308,
-  "dropped_invalid": 118,
-  "merged_duplicates": 96,
+  "dropped_invalid": 110,
+  "merged_duplicates": 101,
   "dropped_xml": 6,
-  "output": 94,
-  "normal": 60,
-  "premium": 34,
-  "manual_exportable": 88,
+  "output": 97,
+  "normal": 59,
+  "premium": 38,
+  "manual_exportable": 86,
   "invalid_samples": [
     {
       "host": "caiji.dbzy5.com",
@@ -71,27 +71,12 @@
     },
     {
       "host": "www.xxibaozyw.com",
-      "reason": "接口解析错误/非JSON",
+      "reason": "超时/宕机",
       "from": "own"
     },
     {
       "host": "www.xiangjiaozyw.com",
       "reason": "接口解析错误/非JSON",
-      "from": "own"
-    },
-    {
-      "host": "www.msnii.com",
-      "reason": "超时/宕机",
-      "from": "own"
-    },
-    {
-      "host": "www.pgxdy.com",
-      "reason": "超时/宕机",
-      "from": "own"
-    },
-    {
-      "host": "www.kxgav.com",
-      "reason": "超时/宕机",
       "from": "own"
     },
     {
@@ -120,6 +105,11 @@
       "from": "p680"
     },
     {
+      "host": "lovedan.net",
+      "reason": "接口解析错误/非JSON",
+      "from": "p680"
+    },
+    {
       "host": "lbapiby.com",
       "reason": "HTTP 非200/宕机",
       "from": "p680"
@@ -140,24 +130,14 @@
       "from": "p680"
     },
     {
-      "host": "www.msnii.com",
-      "reason": "超时/宕机",
-      "from": "p680"
-    },
-    {
-      "host": "www.pgxdy.com",
-      "reason": "超时/宕机",
-      "from": "p680"
-    },
-    {
-      "host": "www.kxgav.com",
-      "reason": "超时/宕机",
-      "from": "p680"
-    },
-    {
       "host": "caiji.semaozy.net",
       "reason": "列表为空",
       "from": "p680"
+    },
+    {
+      "host": "lovedan.net",
+      "reason": "接口解析错误/非JSON",
+      "from": "k335"
     },
     {
       "host": "dbzy.tv",
@@ -222,6 +202,26 @@
     {
       "host": "caiji.putaozy.net",
       "reason": "超时/宕机",
+      "from": "k335"
+    },
+    {
+      "host": "www.yyzywcj.com",
+      "reason": "超时/宕机",
+      "from": "k335"
+    },
+    {
+      "host": "pz.v88.qzz.io",
+      "reason": "HTTP 非200/宕机",
+      "from": "k335"
+    },
+    {
+      "host": "kkzy.me",
+      "reason": "超时/宕机",
+      "from": "k335"
+    },
+    {
+      "host": "pz.v88.qzz.io",
+      "reason": "HTTP 非200/宕机",
       "from": "k335"
     }
   ],
