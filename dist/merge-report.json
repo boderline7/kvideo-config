@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25 08:07 +08:00",
+  "generated_at": "2026-12-26 07:54 +08:00",
   "upstream": "本仓库 + puppet680/KVideo-config + 335459215/kvideo-sources",
   "inputs": {
     "本仓库": {
@@ -116,7 +116,7 @@
     },
     {
       "host": "lovedan.net",
-      "reason": "接口解析错误/非JSON",
+      "reason": "超时/宕机",
       "from": "p680"
     },
     {
@@ -146,7 +146,7 @@
     },
     {
       "host": "lovedan.net",
-      "reason": "接口解析错误/非JSON",
+      "reason": "超时/宕机",
       "from": "k335"
     },
     {
