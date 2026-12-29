@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28 07:45 +08:00",
+  "generated_at": "2026-12-29 10:54 +08:00",
   "upstream": "本仓库 + puppet680/KVideo-config + 335459215/kvideo-sources",
   "inputs": {
     "本仓库": {
@@ -216,7 +216,7 @@
     },
     {
       "host": "pz.v88.qzz.io",
-      "reason": "HTTP 非200/宕机",
+      "reason": "超时/宕机",
       "from": "k335"
     },
     {
