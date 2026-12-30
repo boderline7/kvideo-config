@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29 10:54 +08:00",
+  "generated_at": "2026-12-30 09:18 +08:00",
   "upstream": "本仓库 + puppet680/KVideo-config + 335459215/kvideo-sources",
   "inputs": {
     "本仓库": {
@@ -16,13 +16,13 @@
     }
   },
   "collected": 308,
-  "dropped_invalid": 110,
-  "merged_duplicates": 100,
+  "dropped_invalid": 115,
+  "merged_duplicates": 97,
   "dropped_xml": 6,
-  "output": 98,
-  "normal": 59,
-  "premium": 39,
-  "manual_exportable": 87,
+  "output": 96,
+  "normal": 58,
+  "premium": 38,
+  "manual_exportable": 85,
   "invalid_samples": [
     {
       "host": "caiji.dbzy5.com",
@@ -62,6 +62,11 @@
     {
       "host": "www.yyzywcj.com",
       "reason": "超时/宕机",
+      "from": "own"
+    },
+    {
+      "host": "api.xiaojizy.live",
+      "reason": "列表为空",
       "from": "own"
     },
     {
@@ -115,6 +120,11 @@
       "from": "p680"
     },
     {
+      "host": "lovedan.net",
+      "reason": "HTTP 非200/宕机",
+      "from": "p680"
+    },
+    {
       "host": "lbapiby.com",
       "reason": "HTTP 非200/宕机",
       "from": "p680"
@@ -122,6 +132,11 @@
     {
       "host": "www.yyzywcj.com",
       "reason": "超时/宕机",
+      "from": "p680"
+    },
+    {
+      "host": "api.xiaojizy.live",
+      "reason": "列表为空",
       "from": "p680"
     },
     {
@@ -138,6 +153,11 @@
       "host": "caiji.semaozy.net",
       "reason": "列表为空",
       "from": "p680"
+    },
+    {
+      "host": "lovedan.net",
+      "reason": "HTTP 非200/宕机",
+      "from": "k335"
     },
     {
       "host": "api.maoyanapi.top",
@@ -202,26 +222,6 @@
     {
       "host": "p2100.net",
       "reason": "HTTP 非200/宕机",
-      "from": "k335"
-    },
-    {
-      "host": "caiji.putaozy.net",
-      "reason": "超时/宕机",
-      "from": "k335"
-    },
-    {
-      "host": "www.yyzywcj.com",
-      "reason": "超时/宕机",
-      "from": "k335"
-    },
-    {
-      "host": "pz.v88.qzz.io",
-      "reason": "超时/宕机",
-      "from": "k335"
-    },
-    {
-      "host": "kkzy.me",
-      "reason": "超时/宕机",
       "from": "k335"
     }
   ],
