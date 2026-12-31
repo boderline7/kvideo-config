@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30 09:18 +08:00",
+  "generated_at": "2026-12-31 08:59 +08:00",
   "upstream": "本仓库 + puppet680/KVideo-config + 335459215/kvideo-sources",
   "inputs": {
     "本仓库": {
@@ -16,13 +16,13 @@
     }
   },
   "collected": 308,
-  "dropped_invalid": 115,
-  "merged_duplicates": 97,
+  "dropped_invalid": 112,
+  "merged_duplicates": 99,
   "dropped_xml": 6,
-  "output": 96,
+  "output": 97,
   "normal": 58,
-  "premium": 38,
-  "manual_exportable": 85,
+  "premium": 39,
+  "manual_exportable": 86,
   "invalid_samples": [
     {
       "host": "caiji.dbzy5.com",
@@ -62,11 +62,6 @@
     {
       "host": "www.yyzywcj.com",
       "reason": "超时/宕机",
-      "from": "own"
-    },
-    {
-      "host": "api.xiaojizy.live",
-      "reason": "列表为空",
       "from": "own"
     },
     {
@@ -132,11 +127,6 @@
     {
       "host": "www.yyzywcj.com",
       "reason": "超时/宕机",
-      "from": "p680"
-    },
-    {
-      "host": "api.xiaojizy.live",
-      "reason": "列表为空",
       "from": "p680"
     },
     {
@@ -222,6 +212,16 @@
     {
       "host": "p2100.net",
       "reason": "HTTP 非200/宕机",
+      "from": "k335"
+    },
+    {
+      "host": "caiji.putaozy.net",
+      "reason": "超时/宕机",
+      "from": "k335"
+    },
+    {
+      "host": "www.yyzywcj.com",
+      "reason": "超时/宕机",
       "from": "k335"
     }
   ],
